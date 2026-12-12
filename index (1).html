@@ -1,0 +1,1104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Kusanga Consultancy</title>
+<meta name="description" content="Kusanga Consultancy and General Services is a Lusaka-based consultancy offering company registration and regulatory compliance, accounting and auditing, HR, marketing and business development, and academic research.">
+<meta property="og:title" content="Kusanga Consultancy and General Services">
+<meta property="og:description" content="Business support for startups, SMEs, corporates, and individuals in Zambia: compliance, accounting, HR, marketing, and research.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap">
+<style>
+/* Layout: a multi-page site. White pages, navy diagonal corners, thin-dark + bold-slate two-tone headings, navy label bars (from the printed profile). */
+:root {
+  --bg: #ffffff;
+  --surface: #f2f5f9;
+  --ink: #17151f;
+  --muted: #55606d;
+  --navy: #254b78;
+  --slate: #6f8aa3;
+  --on-navy: #ffffff;
+  --rule: #c9d3de;
+  --amber: #ffb02e;
+  --font: "Ubuntu", "Trebuchet MS", "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d1520; --surface: #141f2d; --ink: #eef2f7; --muted: #a3b0be;
+    --navy: #2d5a8e; --slate: #8fa9c2; --on-navy: #ffffff; --rule: #2a3a4e; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d1520; --surface: #141f2d; --ink: #eef2f7; --muted: #a3b0be;
+  --navy: #2d5a8e; --slate: #8fa9c2; --on-navy: #ffffff; --rule: #2a3a4e; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.65; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 40; background: var(--bg); }
+h1, h2, h3, h4, p, ul { margin: 0; }
+h1, h2, h3 { text-wrap: balance; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; }
+.wrap { width: 100%; max-width: 1120px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 2px solid var(--slate); outline-offset: 3px; }
+
+/* header */
+header.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); border-bottom: 1px solid var(--rule); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 10px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
+.brand svg { width: 44px; height: 44px; flex: none; }
+.brand b { display: block; font-size: 13px; font-weight: 700; letter-spacing: .04em; line-height: 1.15; }
+.brand small { display: block; font-size: 8.5px; letter-spacing: .3em; color: var(--muted); text-transform: uppercase; }
+nav.main { display: flex; gap: 20px; align-items: center; }
+nav.main a { text-decoration: none; font-size: 12.5px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; padding-block: 6px; border-bottom: 2px solid transparent; white-space: nowrap; }
+nav.main a:hover { border-color: var(--slate); }
+nav.main a[aria-current="page"] { border-color: var(--navy); color: var(--navy); font-weight: 700; }
+:root[data-theme="dark"] nav.main a[aria-current="page"] { color: var(--slate); border-color: var(--slate); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) nav.main a[aria-current="page"] { color: var(--slate); border-color: var(--slate); } }
+.burger { display: none; background: var(--navy); color: var(--on-navy); border: 0; font: 700 12px var(--font); letter-spacing: .14em; text-transform: uppercase; padding: 10px 16px; cursor: pointer; }
+@media (max-width: 1140px) {
+  .burger { display: block; }
+  nav.main { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--bg); border-bottom: 1px solid var(--rule); flex-direction: column; align-items: stretch; gap: 0; padding: 8px max(16px, env(safe-area-inset-right, 0px)) 14px max(16px, env(safe-area-inset-left, 0px)); }
+  nav.main.open { display: flex; }
+  nav.main a { padding-block: 12px; border-bottom: 1px solid var(--rule); }
+}
+
+/* shared type */
+.title { font-size: clamp(2.1rem, 6vw, 3.8rem); line-height: 1.06; text-transform: uppercase; }
+.title .a { display: block; font-weight: 300; }
+.title .b { display: block; font-weight: 700; color: var(--slate); letter-spacing: .08em; }
+.rule { width: 190px; max-width: 50%; height: 1px; background: var(--slate); margin-top: 22px; }
+.tag { display: inline-block; background: var(--navy); color: var(--on-navy); font-weight: 700; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; padding: 9px 30px; margin-bottom: 12px; }
+.lede { color: var(--muted); font-size: 1.1rem; max-width: 36rem; }
+.muted { color: var(--muted); }
+.cta { display: inline-block; background: var(--navy); color: var(--on-navy); text-decoration: none; font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; padding: 14px 30px; border: 0; cursor: pointer; font-family: var(--font); }
+.cta:hover { filter: brightness(1.15); }
+.cta.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--slate); }
+.on-navy .cta.ghost { color: var(--on-navy); box-shadow: inset 0 0 0 1.5px var(--on-navy); }
+.row { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+section.pad { padding-block: 76px; }
+.view { animation: fade .35s ease; }
+@keyframes fade { from { opacity: .001; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .view { animation: none; } html { scroll-behavior: auto; } }
+
+/* page banner (inner pages) */
+.banner { position: relative; overflow: hidden; background: var(--navy); color: var(--on-navy); padding-block: 66px 56px; }
+.banner .title .b, .banner .title .a { color: var(--on-navy); }
+.banner .rule { background: var(--on-navy); }
+.banner p.lede { color: var(--on-navy); opacity: .92; margin-top: 22px; }
+.banner .crumb { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; opacity: .8; margin-bottom: 14px; }
+.banner .crumb a { text-decoration: none; }
+.banner .crumb a:hover { text-decoration: underline; }
+.banner .bin { position: absolute; inset: 0 0 0 auto; width: 42%; margin: 0; overflow: hidden; font: 700 22px/1.35 ui-monospace, Menlo, Consolas, monospace; letter-spacing: .1em; color: #4aa3ff; text-shadow: 0 0 10px rgba(74,163,255,.7); opacity: .45; word-break: break-all; clip-path: polygon(30% 0, 100% 0, 100% 100%, 0 100%); }
+.banner .wrap { position: relative; z-index: 1; }
+
+/* home hero */
+.hero { position: relative; overflow: hidden; padding-block: 76px 130px; }
+.hero::before { content: ""; position: absolute; top: 0; right: 0; width: min(38vw, 440px); aspect-ratio: 1; background: var(--navy); clip-path: polygon(30% 0, 100% 0, 100% 70%); }
+.hero::after { content: ""; position: absolute; left: 0; bottom: 0; width: min(60vw, 560px); height: min(30vw, 280px); background: var(--navy); clip-path: polygon(0 0, 33% 0, 100% 100%, 0 100%); }
+.hero .wrap { position: relative; z-index: 1; }
+.hero .title { font-size: clamp(2.2rem, 6.4vw, 4.2rem); }
+.hero .lede { margin-top: 28px; }
+.chart { position: absolute; z-index: 1; right: 7%; top: 120px; width: min(26vw, 280px); }
+@media (max-width: 860px) { .chart { display: none; } }
+
+/* cards */
+.grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); margin-top: 40px; }
+.card { min-width: 0; display: flex; flex-direction: column; gap: 10px; background: var(--surface); padding: 26px 24px 22px; text-decoration: none; border-top: 4px solid var(--navy); }
+a.card:hover { border-top-color: var(--slate); transform: translateY(-2px); }
+.card { transition: transform .2s ease; }
+.card h3 { font-size: 1.02rem; text-transform: uppercase; letter-spacing: .07em; color: var(--navy); font-weight: 700; }
+:root[data-theme="dark"] .card h3 { color: var(--slate); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .card h3 { color: var(--slate); } }
+.card p { color: var(--muted); font-size: .95rem; }
+.card .more { margin-top: auto; padding-top: 8px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--slate); }
+.ico { width: 40px; height: 40px; }
+.ico * { fill: none; stroke: var(--slate); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+.surface { background: var(--surface); }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; }
+.two > * { min-width: 0; }
+@media (max-width: 820px) { .two { grid-template-columns: 1fr; gap: 36px; } }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.chip { text-decoration: none; background: var(--navy); color: var(--on-navy); font-weight: 700; letter-spacing: .12em; font-size: 13px; padding: 9px 18px; }
+.chip:hover { background: var(--slate); }
+
+/* values */
+.vgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 30px 28px; margin-top: 40px; }
+.vgrid > div { min-width: 0; }
+.vgrid .tag { font-size: 13px; padding: 9px 22px; }
+.vgrid p { color: var(--muted); font-size: .96rem; }
+
+/* detail pages */
+.items { display: grid; gap: 0; margin-top: 30px; border-top: 1px solid var(--rule); }
+.items li { padding: 16px 0 16px 34px; border-bottom: 1px solid var(--rule); position: relative; }
+.items li::before { content: ""; position: absolute; left: 4px; top: 25px; width: 14px; height: 2px; background: var(--slate); }
+.items b { display: block; font-weight: 700; }
+.items span { color: var(--muted); font-size: .95rem; }
+.side { background: var(--surface); padding: 26px 24px; align-self: start; }
+.side h3 { font-size: .85rem; text-transform: uppercase; letter-spacing: .14em; color: var(--slate); margin-bottom: 12px; }
+.side ul li { padding: 7px 0; border-bottom: 1px solid var(--rule); }
+.side ul li:last-child { border: 0; }
+.pager { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.pager a { text-decoration: none; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; color: var(--navy); }
+:root[data-theme="dark"] .pager a { color: var(--slate); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pager a { color: var(--slate); } }
+
+/* process */
+.steps { counter-reset: s; display: grid; gap: 0; margin-top: 40px; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 20px; padding: 26px 0; border-bottom: 1px solid var(--rule); }
+.steps li::before { content: counter(s); font-size: 3rem; font-weight: 300; line-height: 1; color: var(--slate); }
+.steps h3 { text-transform: uppercase; letter-spacing: .08em; font-size: 1.05rem; color: var(--navy); }
+:root[data-theme="dark"] .steps h3 { color: var(--slate); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .steps h3 { color: var(--slate); } }
+.steps p { color: var(--muted); margin-top: 4px; max-width: 40rem; }
+
+/* faq */
+details { border-bottom: 1px solid var(--rule); padding-block: 4px; }
+details:first-of-type { border-top: 1px solid var(--rule); }
+summary { cursor: pointer; font-weight: 500; font-size: 1.05rem; padding: 16px 30px 16px 0; list-style: none; position: relative; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: 4px; top: 12px; font-size: 1.6rem; font-weight: 300; color: var(--slate); }
+details[open] summary::after { content: "\2212"; }
+details p { color: var(--muted); padding: 0 0 18px; max-width: 42rem; }
+
+/* compliance guide */
+.body-card { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 24px; padding: 26px 0; border-bottom: 1px solid var(--rule); }
+.body-card .code { font-size: 1.7rem; font-weight: 700; letter-spacing: .06em; color: var(--slate); }
+.body-card h3 { font-size: 1rem; text-transform: uppercase; letter-spacing: .06em; color: var(--navy); }
+:root[data-theme="dark"] .body-card h3 { color: var(--slate); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .body-card h3 { color: var(--slate); } }
+.body-card p { color: var(--muted); margin-top: 4px; }
+.body-card .how { margin-top: 8px; font-size: .95rem; }
+@media (max-width: 560px) { .body-card { grid-template-columns: 1fr; gap: 6px; } }
+
+/* contact */
+.form { display: grid; gap: 18px; }
+.form label, .form legend { display: block; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--slate); margin-bottom: 6px; padding: 0; }
+.form input[type=text], .form select, .form textarea { width: 100%; font: inherit; color: var(--ink); background: var(--bg); border: 1.5px solid var(--rule); padding: 12px 14px; border-radius: 0; }
+.form textarea { min-height: 110px; resize: vertical; }
+.form fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.checks { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.checks label { display: flex; align-items: center; gap: 10px; text-transform: none; letter-spacing: 0; font-weight: 400; font-size: .95rem; color: var(--ink); margin: 0; }
+.checks input { width: 18px; height: 18px; accent-color: var(--navy); }
+.preview { white-space: pre-wrap; background: var(--surface); padding: 20px; font-size: .95rem; border-left: 4px solid var(--navy); min-height: 120px; overflow-wrap: anywhere; }
+.loc { display: flex; align-items: center; gap: 12px; margin-top: 24px; font-style: italic; font-size: 1.1rem; }
+.pin { width: 38px; height: 38px; border-radius: 50%; background: var(--navy); display: grid; place-items: center; flex: none; }
+.pin svg { width: 20px; height: 20px; }
+.ctable { display: grid; gap: 12px; margin-top: 26px; }
+.ctable div { display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap; }
+.ctable dt { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--slate); width: 80px; flex: none; }
+.ctable dd { margin: 0; }
+
+footer { background: var(--navy); color: var(--on-navy); margin-top: 0; }
+footer .wrap { display: grid; grid-template-columns: 1.4fr repeat(2, 1fr); gap: 36px; padding-block: 48px 36px; }
+footer .wrap > * { min-width: 0; }
+footer h4 { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 12px; opacity: .8; }
+footer a { text-decoration: none; display: block; padding-block: 3px; opacity: .92; }
+footer a:hover { text-decoration: underline; }
+footer .copy { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,.2); padding-top: 18px; font-size: 13px; opacity: .8; }
+@media (max-width: 760px) { footer .wrap { grid-template-columns: 1fr 1fr; } footer .wrap > :first-child { grid-column: 1 / -1; } }
+
+/* ask assistant + request zone */
+.cta.sm { padding: 10px 18px; font-size: 12px; }
+.cta.wa { background: #1d7f48; color: #ffffff; }
+.ho { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.ho .addr { flex-basis: 100%; font-size: .9rem; color: var(--muted); overflow-wrap: anywhere; }
+.chat { border: 1.5px solid var(--rule); background: var(--bg); display: flex; flex-direction: column; min-width: 0; }
+.chat-head { background: var(--navy); color: var(--on-navy); padding: 14px 20px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 13px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.chat-head button { background: transparent; border: 1.5px solid var(--on-navy); color: var(--on-navy); font: 500 11px var(--font); letter-spacing: .12em; text-transform: uppercase; padding: 6px 12px; cursor: pointer; }
+.chat-log { padding: 20px; display: flex; flex-direction: column; gap: 14px; min-height: 340px; max-height: 540px; overflow-y: auto; }
+.msg { max-width: 92%; padding: 12px 16px; overflow-wrap: anywhere; min-width: 0; }
+.msg.bot { background: var(--surface); align-self: flex-start; border-left: 4px solid var(--navy); }
+.msg.me { background: var(--navy); color: var(--on-navy); align-self: flex-end; }
+.msg p + p { margin-top: 8px; }
+.msg .law { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--rule); font-size: .88rem; color: var(--muted); }
+.msg .nxt { margin-top: 8px; font-size: .92rem; }
+.msg .nxt a { color: var(--navy); font-weight: 700; }
+:root[data-theme="dark"] .msg .nxt a { color: var(--slate); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .msg .nxt a { color: var(--slate); } }
+.quick { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 20px 16px; }
+.q { font: inherit; font-size: .92rem; text-align: left; background: transparent; border: 1.5px solid var(--slate); color: var(--ink); padding: 8px 14px; cursor: pointer; }
+.q:hover, .q:focus-visible { background: var(--navy); color: var(--on-navy); border-color: var(--navy); }
+.askrow { display: flex; border-top: 1.5px solid var(--rule); }
+.askrow input { flex: 1; min-width: 0; font: inherit; color: var(--ink); background: var(--bg); border: 0; padding: 14px 16px; border-radius: 0; }
+.askrow button { border: 0; background: var(--navy); color: var(--on-navy); font: 700 12px var(--font); letter-spacing: .14em; text-transform: uppercase; padding: 0 22px; cursor: pointer; }
+.zone .field { margin-top: 12px; }
+.zone label { display: block; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--slate); margin-bottom: 4px; }
+.zone input, .zone textarea { width: 100%; font: inherit; color: var(--ink); background: var(--bg); border: 1.5px solid var(--rule); padding: 10px 12px; border-radius: 0; }
+.zone textarea { min-height: 96px; resize: vertical; }
+.note { font-size: .88rem; color: var(--muted); margin-top: 14px; }
+.disc { font-size: .85rem; color: var(--muted); margin-top: 14px; max-width: 46rem; }
+
+/* slideshow */
+.show { position: relative; color: #ffffff; overflow: hidden; }
+.slides { display: grid; }
+.slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .7s ease, visibility .7s; position: relative; overflow: hidden; }
+.slide.on { opacity: 1; visibility: visible; }
+.slide.t0 { background: linear-gradient(120deg, #254b78 0%, #17304f 100%); }
+.slide.t1 { background: linear-gradient(120deg, #2a5a8c 0%, #1a3a5e 100%); }
+.slide.t2 { background: linear-gradient(120deg, #1f4166 0%, #2f6a8f 100%); }
+.slide.t3 { background: linear-gradient(120deg, #2b3f78 0%, #1a2a52 100%); }
+.slide.t4 { background: linear-gradient(120deg, #264f6e 0%, #1b3453 100%); }
+.slide.t5 { background: linear-gradient(120deg, #1e3d63 0%, #34588a 100%); }
+.slide::before { content: ""; position: absolute; right: -8%; top: -30%; width: 55%; aspect-ratio: 1; border-radius: 50%; background: rgba(255,255,255,.06); }
+.slide::after { content: ""; position: absolute; left: 0; bottom: 0; width: 38%; height: 38%; background: rgba(255,255,255,.05); clip-path: polygon(0 0, 40% 0, 100% 100%, 0 100%); }
+.sl { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 40px; align-items: center; padding-block: 64px 96px; min-height: 520px; }
+.sl > * { min-width: 0; }
+.kick { font-size: 12px; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: #ffb02e; margin-bottom: 14px; }
+.sl-title { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.08; font-weight: 700; margin-bottom: 18px; text-wrap: balance; }
+.sl-text p:not(.kick) { max-width: 32rem; opacity: .92; font-size: 1.05rem; }
+.sl-text .cta { color: #17304f; }
+.sl-text .cta.ghost { color: #ffffff; box-shadow: inset 0 0 0 1.5px #ffffff; background: transparent; }
+.cta.amber { background: #ffb02e; color: #17304f; }
+.sc { width: 100%; max-width: 520px; height: auto; display: block; margin-inline: auto; filter: drop-shadow(0 18px 30px rgba(0,0,0,.25)); }
+.fl { animation: float 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+.slide.on .bars rect { animation: rise 1s ease-out both; transform-box: fill-box; transform-origin: bottom; }
+.slide.on .bars rect:nth-child(2) { animation-delay: .08s; } .slide.on .bars rect:nth-child(3) { animation-delay: .16s; } .slide.on .bars rect:nth-child(4) { animation-delay: .24s; } .slide.on .bars rect:nth-child(5) { animation-delay: .32s; }
+@keyframes rise { from { transform: scaleY(.15); } to { transform: scaleY(1); } }
+.ctl { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; padding-bottom: 20px; }
+.ctl-in { display: flex; align-items: center; gap: 12px; }
+.dots { display: flex; gap: 8px; flex: 1; }
+.dot { width: 34px; height: 5px; border: 0; padding: 0; background: rgba(255,255,255,.35); cursor: pointer; }
+.dot[aria-current="true"] { background: #ffb02e; }
+.cb { background: rgba(255,255,255,.14); color: #fff; border: 1.5px solid rgba(255,255,255,.55); font: 700 14px var(--font); min-width: 42px; height: 40px; cursor: pointer; padding: 0 12px; }
+.cb:hover { background: rgba(255,255,255,.28); }
+.cb.pp { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
+@media (max-width: 820px) {
+  .sl { grid-template-columns: 1fr; gap: 14px; padding-block: 36px 92px; min-height: 0; }
+  .sl-art { order: -1; }
+  .sc { max-width: 280px; }
+  .dot { width: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .fl, .slide.on .bars rect { animation: none; } .slide { transition: none; } }
+
+/* polish */
+.banner { background: linear-gradient(120deg, var(--navy), color-mix(in srgb, var(--navy) 62%, #000)); }
+.banner .art { position: absolute; right: 6%; top: 50%; transform: translateY(-50%); width: min(30vw, 340px); z-index: 1; opacity: .95; }
+.banner .art .sc { filter: drop-shadow(0 14px 24px rgba(0,0,0,.3)); }
+@media (max-width: 860px) { .banner .art { display: none; } }
+.card { box-shadow: 0 1px 0 var(--rule); }
+a.card:hover { box-shadow: 0 14px 30px rgba(23,48,79,.18); }
+.title .b { background: linear-gradient(90deg, var(--slate), var(--navy)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.banner .title .b, .contact .title .b, .slide .title .b { background: none; -webkit-text-fill-color: currentColor; }
+:root[data-theme="dark"] .title .b { background: linear-gradient(90deg, var(--slate), #cfe0f1); -webkit-background-clip: text; background-clip: text; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .title .b { background: linear-gradient(90deg, var(--slate), #cfe0f1); -webkit-background-clip: text; background-clip: text; } }
+</style>
+</head>
+<body>
+
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="Kusanga Consultancy and General Services, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="14" y="10" width="30" height="30" transform="rotate(45 29 25)" fill="none" stroke="var(--slate)" stroke-width="1.6"/>
+        <path d="M8 36 C 22 40, 36 28, 56 14 C 44 34, 28 46, 8 36 Z" fill="var(--navy)"/>
+        <path d="M12 42 C 26 44, 40 36, 52 26" fill="none" stroke="var(--slate)" stroke-width="2"/>
+      </svg>
+      <span><b>KUSANGA CONSULTANCY</b><small>and general services</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#about" data-nav="about">About</a>
+      <a href="#services" data-nav="services">Services</a>
+      <a href="#process" data-nav="process">How we work</a>
+      <a href="#compliance-guide" data-nav="compliance-guide">Compliance guide</a>
+      <a href="#ask" data-nav="ask">Ask Kusanga</a>
+      <a href="#faq" data-nav="faq">FAQ</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<div class="view" id="v-home" hidden>
+  <div class="show" id="show" role="region" aria-roledescription="carousel" aria-label="Kusanga highlights">
+    <div class="slides">
+
+      <article class="slide on t0" aria-label="1 of 6">
+        <div class="wrap sl">
+          <div class="sl-text">
+            <p class="kick">Lusaka, Zambia</p>
+            <h2 class="sl-title">Business support that keeps you compliant and growing</h2>
+            <p>Comprehensive solutions for startups, SMEs, corporates, and individuals.</p>
+            <div class="row"><a class="cta amber" href="#services">Explore our services</a><a class="cta ghost" href="#ask">Ask a question</a></div>
+          </div>
+          <div class="sl-art">
+            <svg class="sc" id="scene-intro" viewBox="0 0 600 400" role="img" aria-label="City skyline with a rising growth arrow">
+              <circle cx="450" cy="130" r="78" fill="#fff" opacity=".08"/>
+              <g fill="#fff" opacity=".92"><rect x="50" y="220" width="70" height="140"/><rect x="130" y="160" width="80" height="200"/><rect x="220" y="250" width="60" height="110"/><rect x="290" y="120" width="90" height="240"/><rect x="390" y="200" width="70" height="160"/><rect x="470" y="260" width="70" height="100"/></g>
+              <g fill="#6f8aa3"><rect x="64" y="238" width="14" height="14"/><rect x="92" y="238" width="14" height="14"/><rect x="64" y="270" width="14" height="14"/><rect x="92" y="270" width="14" height="14"/><rect x="148" y="180" width="14" height="14"/><rect x="178" y="180" width="14" height="14"/><rect x="148" y="212" width="14" height="14"/><rect x="178" y="212" width="14" height="14"/><rect x="310" y="142" width="16" height="16"/><rect x="344" y="142" width="16" height="16"/><rect x="310" y="178" width="16" height="16"/><rect x="344" y="178" width="16" height="16"/><rect x="310" y="214" width="16" height="16"/><rect x="344" y="214" width="16" height="16"/><rect x="408" y="220" width="14" height="14"/><rect x="436" y="220" width="14" height="14"/><rect x="486" y="280" width="14" height="14"/><rect x="512" y="280" width="14" height="14"/></g>
+              <path d="M30 360H570" stroke="#fff" stroke-width="3"/>
+              <g class="fl"><path d="M70 190 L190 120 L262 160 L430 60" fill="none" stroke="#ffb02e" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/><path d="M400 52 L448 44 L440 92 Z" fill="#ffb02e"/></g>
+            </svg>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide t1" aria-label="2 of 6" aria-hidden="true">
+        <div class="wrap sl">
+          <div class="sl-text">
+            <p class="kick">Registration &amp; Compliance</p>
+            <h2 class="sl-title">Registered, compliant, and tender-ready</h2>
+            <p>Company registration, tax and social security compliance, and tender participation, with PACRA, ZRA, NAPSA, NHIMA, NCC, and ZPPA.</p>
+            <div class="row"><a class="cta amber" href="#registration" tabindex="-1">See this service</a></div>
+          </div>
+          <div class="sl-art">
+            <svg class="sc" id="scene-registration" viewBox="0 0 600 400" role="img" aria-label="A certified document next to an official building">
+              <g fill="#fff" opacity=".92"><polygon points="400,170 470,120 540,170"/><rect x="410" y="178" width="120" height="10"/><rect x="418" y="196" width="16" height="110"/><rect x="452" y="196" width="16" height="110"/><rect x="486" y="196" width="16" height="110"/><rect x="516" y="196" width="14" height="110"/><rect x="400" y="312" width="140" height="14"/><rect x="388" y="330" width="164" height="16"/></g>
+              <g class="fl"><rect x="90" y="50" width="240" height="300" rx="8" fill="#fff"/><g fill="#6f8aa3"><rect x="118" y="84" width="120" height="12" rx="4"/><rect x="118" y="116" width="184" height="8" rx="4"/><rect x="118" y="136" width="170" height="8" rx="4"/><rect x="118" y="156" width="184" height="8" rx="4"/><rect x="118" y="176" width="140" height="8" rx="4"/><rect x="118" y="208" width="184" height="8" rx="4"/><rect x="118" y="228" width="110" height="8" rx="4"/></g><circle cx="250" cy="290" r="40" fill="none" stroke="#ffb02e" stroke-width="7"/><path d="M231 290 L246 305 L272 274" fill="none" stroke="#ffb02e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+            </svg>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide t2" aria-label="3 of 6" aria-hidden="true">
+        <div class="wrap sl">
+          <div class="sl-text">
+            <p class="kick">Accounting &amp; Auditing</p>
+            <h2 class="sl-title">Books you can trust</h2>
+            <p>Bookkeeping, payroll, financial reporting, budgeting, tax advisory, and audit support for sound financial governance.</p>
+            <div class="row"><a class="cta amber" href="#accounting" tabindex="-1">See this service</a></div>
+          </div>
+          <div class="sl-art">
+            <svg class="sc" id="scene-accounting" viewBox="0 0 600 400" role="img" aria-label="A rising bar chart with coins and a calculator">
+              <path d="M60 350H560M60 350V50" stroke="#fff" stroke-width="3" fill="none"/>
+              <g class="bars"><rect x="100" y="270" width="50" height="80" fill="#fff" opacity=".55"/><rect x="170" y="230" width="50" height="120" fill="#fff" opacity=".7"/><rect x="240" y="190" width="50" height="160" fill="#fff" opacity=".82"/><rect x="310" y="140" width="50" height="210" fill="#fff" opacity=".92"/><rect x="380" y="90" width="50" height="260" fill="#ffb02e"/></g>
+              <g class="fl" fill="#ffb02e"><ellipse cx="500" cy="330" rx="46" ry="14"/><ellipse cx="500" cy="310" rx="46" ry="14"/><ellipse cx="500" cy="290" rx="46" ry="14"/><ellipse cx="500" cy="270" rx="46" ry="14" fill="#ffd27a"/></g>
+              <g class="fl"><rect x="440" y="60" width="110" height="140" rx="10" fill="#fff"/><rect x="454" y="74" width="82" height="34" rx="4" fill="#6f8aa3"/><g fill="#254b78"><rect x="456" y="122" width="20" height="16" rx="3"/><rect x="484" y="122" width="20" height="16" rx="3"/><rect x="512" y="122" width="20" height="16" rx="3"/><rect x="456" y="148" width="20" height="16" rx="3"/><rect x="484" y="148" width="20" height="16" rx="3"/><rect x="512" y="148" width="20" height="16" rx="3"/></g></g>
+            </svg>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide t3" aria-label="4 of 6" aria-hidden="true">
+        <div class="wrap sl">
+          <div class="sl-text">
+            <p class="kick">Human Resources</p>
+            <h2 class="sl-title">People managed well</h2>
+            <p>Employment contracts, HR policies, performance management, and labour law compliance advice.</p>
+            <div class="row"><a class="cta amber" href="#hr" tabindex="-1">See this service</a></div>
+          </div>
+          <div class="sl-art">
+            <svg class="sc" id="scene-hr" viewBox="0 0 600 400" role="img" aria-label="Three people standing together above a signed contract">
+              <circle cx="300" cy="170" r="130" fill="#fff" opacity=".07"/>
+              <g fill="#fff" opacity=".85"><circle cx="190" cy="140" r="34"/><path d="M130 270 C130 205 250 205 250 270 Z"/><circle cx="410" cy="140" r="34"/><path d="M350 270 C350 205 470 205 470 270 Z"/></g>
+              <g class="fl"><circle cx="300" cy="110" r="42" fill="#ffb02e"/><path d="M228 250 C228 170 372 170 372 250 Z" fill="#ffb02e"/></g>
+              <rect x="170" y="290" width="260" height="80" rx="8" fill="#fff"/><g fill="#6f8aa3"><rect x="192" y="308" width="150" height="8" rx="4"/><rect x="192" y="326" width="190" height="8" rx="4"/></g><path d="M195 354 C215 336 225 366 245 348 S275 340 290 352" fill="none" stroke="#254b78" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide t4" aria-label="5 of 6" aria-hidden="true">
+        <div class="wrap sl">
+          <div class="sl-text">
+            <p class="kick">Marketing &amp; Growth</p>
+            <h2 class="sl-title">A visible brand and growing revenue</h2>
+            <p>Strategic marketing plans, branding, digital campaigns, market research, and sales optimisation.</p>
+            <div class="row"><a class="cta amber" href="#marketing" tabindex="-1">See this service</a></div>
+          </div>
+          <div class="sl-art">
+            <svg class="sc" id="scene-marketing" viewBox="0 0 600 400" role="img" aria-label="A megaphone sending out a message beside a rising trend">
+              <g class="fl"><polygon points="90,170 250,90 250,290 90,230" fill="#fff"/><rect x="60" y="170" width="40" height="60" rx="6" fill="#6f8aa3"/><rect x="110" y="230" width="36" height="70" rx="8" fill="#fff" opacity=".85"/></g>
+              <g fill="none" stroke="#ffb02e" stroke-width="8" stroke-linecap="round"><path d="M290 150 C320 180 320 210 290 240"/><path d="M325 120 C375 170 375 230 325 280"/><path d="M360 90 C430 160 430 240 360 310"/></g>
+              <g fill="#fff" opacity=".9"><rect x="440" y="80" width="110" height="54" rx="12"/><polygon points="460,134 478,134 462,152"/><rect x="470" y="290" width="90" height="46" rx="12" opacity=".7"/></g>
+              <path d="M420 250 L470 210 L505 230 L555 170" fill="none" stroke="#ffb02e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+      </article>
+
+      <article class="slide t5" aria-label="6 of 6" aria-hidden="true">
+        <div class="wrap sl">
+          <div class="sl-text">
+            <p class="kick">Research &amp; Consultancy</p>
+            <h2 class="sl-title">Evidence for better decisions</h2>
+            <p>Proposal writing, data collection, analysis, thesis guidance, and feasibility studies for academic and business needs.</p>
+            <div class="row"><a class="cta amber" href="#research" tabindex="-1">See this service</a></div>
+          </div>
+          <div class="sl-art">
+            <svg class="sc" id="scene-research" viewBox="0 0 600 400" role="img" aria-label="A magnifying glass over a chart beside a stack of books">
+              <g fill="#fff" opacity=".9"><rect x="60" y="320" width="200" height="30" rx="4"/><rect x="80" y="286" width="170" height="30" rx="4"/><rect x="66" y="252" width="190" height="30" rx="4"/></g>
+              <g fill="#6f8aa3"><rect x="76" y="331" width="60" height="8" rx="3"/><rect x="96" y="297" width="60" height="8" rx="3"/><rect x="82" y="263" width="60" height="8" rx="3"/></g>
+              <g class="fl"><circle cx="340" cy="170" r="110" fill="#fff" opacity=".14"/><circle cx="340" cy="170" r="110" fill="none" stroke="#fff" stroke-width="14"/><path d="M420 250 L520 350" stroke="#ffb02e" stroke-width="26" stroke-linecap="round"/><path d="M270 220 L315 170 L350 195 L410 120" fill="none" stroke="#ffb02e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+              <g fill="#fff" opacity=".8"><circle cx="480" cy="70" r="8"/><circle cx="540" cy="110" r="6"/><circle cx="90" cy="90" r="7"/><circle cx="150" cy="150" r="5"/></g>
+            </svg>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <div class="ctl">
+      <div class="wrap ctl-in">
+        <button type="button" class="cb" id="sh-prev" aria-label="Previous slide">←</button>
+        <div class="dots" id="dots"></div>
+        <button type="button" class="cb" id="sh-next" aria-label="Next slide">→</button>
+        <button type="button" class="cb pp" id="sh-pause" aria-label="Pause slideshow">Pause</button>
+      </div>
+    </div>
+  </div>
+  <div class="hero">
+    <div class="wrap">
+      <h1 class="title"><span class="a">Kusanga Consultancy</span><span class="b">and General Services</span></h1>
+      <div class="rule"></div>
+      <p class="lede">Comprehensive business support solutions tailored to startups, SMEs, corporates, and individuals.</p>
+      <p class="lede" style="margin-top:10px;font-size:1rem">Regulatory compliance, operational efficiency, and sustainable business growth, from our base in Lusaka.</p>
+      <div class="row">
+        <a class="cta" href="#services">Explore our services</a>
+        <a class="cta ghost" href="#ask">Ask a question</a>
+        <a class="cta ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <svg class="chart" viewBox="0 0 120 120" aria-hidden="true">
+      <g fill="none" stroke="var(--rule)" stroke-width="1"><path d="M10 110H114M10 80H114M10 50H114M10 20H114"/></g>
+      <path d="M12 98 L40 62 L58 74 L92 26" fill="none" stroke="var(--amber)" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M72 22 L98 18 L96 46 Z" fill="var(--amber)"/>
+    </svg>
+  </div>
+
+  <section class="pad surface">
+    <div class="wrap">
+      <h2 class="title"><span class="a">What we</span><span class="b">Do</span></h2>
+      <div class="rule"></div>
+      <p class="lede" style="margin-top:22px">Five integrated services. Pick one to see what is inside.</p>
+      <div class="grid" id="home-services"></div>
+    </div>
+  </section>
+
+  <section class="pad">
+    <div class="wrap two">
+      <div>
+        <h2 class="title"><span class="a">Built on</span><span class="b">Integrity</span></h2>
+        <div class="rule"></div>
+        <p class="lede" style="margin-top:22px">Honesty, transparency, and strong moral principles in all our dealings. It is the first of seven values that guide how we work.</p>
+        <div class="row"><a class="cta" href="#about">Read about us</a></div>
+      </div>
+      <div>
+        <h2 class="title" style="font-size:clamp(1.5rem,3.6vw,2.2rem)"><span class="a">Zambian bodies</span><span class="b">we work with</span></h2>
+        <div class="chips">
+          <a class="chip" href="#compliance-guide">PACRA</a><a class="chip" href="#compliance-guide">ZRA</a><a class="chip" href="#compliance-guide">NAPSA</a><a class="chip" href="#compliance-guide">NHIMA</a><a class="chip" href="#compliance-guide">NCC</a><a class="chip" href="#compliance-guide">ZPPA</a>
+        </div>
+        <p class="muted" style="margin-top:18px">New to these? The compliance guide explains what each one does and when you will meet it.</p>
+        <div class="row" style="margin-top:18px"><a class="cta ghost" href="#compliance-guide">Open the guide</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" style="background:var(--navy);color:var(--on-navy)">
+    <div class="wrap two on-navy" style="align-items:center">
+      <div>
+        <h2 class="title"><span class="a" style="color:var(--on-navy)">Ready to</span><span class="b" style="color:var(--on-navy)">Talk?</span></h2>
+        <div class="rule" style="background:var(--on-navy)"></div>
+      </div>
+      <div>
+        <p style="font-size:1.1rem">For inquiries, consultations, or more information about our services, please reach out to us today. Our team is ready to assist you.</p>
+        <div class="row"><a class="cta ghost" href="#contact">Start an enquiry</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ABOUT -->
+<div class="view" id="v-about" hidden>
+  <div class="banner">
+    <div class="wrap">
+      <div class="crumb"><a href="#home">Home</a> / About</div>
+      <h1 class="title"><span class="a">About</span><span class="b">Kusanga</span></h1>
+      <div class="rule"></div>
+      <p class="lede">A Lusaka consultancy that handles the paperwork, the numbers, the people side, the market, and the research, so clients can concentrate on the work they do best.</p>
+    </div>
+  </div>
+  <section class="pad">
+    <div class="wrap">
+      <h2 class="title" style="font-size:clamp(1.6rem,4vw,2.4rem);margin-bottom:18px"><span class="a">Who we</span><span class="b">Are</span></h2>
+      <p style="max-width:46rem;font-size:1.1rem;margin-bottom:12px">Kusanga Consultancy and General Services is a Lusaka-based consultancy that provides comprehensive business support to startups, SMEs, corporates, and individuals.</p>
+      <p class="muted" style="max-width:46rem;margin-bottom:56px">We cover corporate registration and regulatory compliance, accounting and auditing, human resources, marketing and business development, and academic research. Our services are designed to ensure regulatory compliance, operational efficiency, and sustainable business growth.</p>
+      <div class="two">
+        <div><span class="tag">Mission</span><p class="muted">To be a leading consultancy and service provider in Zambia and beyond, recognized for quality, integrity, and transformative impact across industries.</p></div>
+        <div><span class="tag">Vision</span><p class="muted">To be a leading consultancy and service provider in Zambia and beyond, recognized for quality, integrity, and transformative impact across industries.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="pad surface">
+    <div class="wrap">
+      <h2 class="title"><span class="a">Core</span><span class="b">Values</span></h2>
+      <div class="rule"></div>
+      <div class="vgrid">
+        <div><span class="tag">Integrity</span><p>We uphold honesty, transparency, and strong moral principles in all our dealings.</p></div>
+        <div><span class="tag">Excellence</span><p>We strive for superior performance and continuous improvement in everything we do.</p></div>
+        <div><span class="tag">Customer-centricity</span><p>Our clients are at the heart of our operations; we aim to exceed their expectations.</p></div>
+        <div><span class="tag">Innovation</span><p>We embrace creativity and forward-thinking solutions to drive client success.</p></div>
+        <div><span class="tag">Professionalism</span><p>We maintain the highest standards of conduct, competence, and respect.</p></div>
+        <div><span class="tag">Accountability</span><p>We take responsibility for our actions and results.</p></div>
+        <div><span class="tag">Collaboration</span><p>We work closely with clients, partners, and communities to achieve shared goals.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="pad">
+    <div class="wrap">
+      <h2 class="title"><span class="a">Who we</span><span class="b">Serve</span></h2>
+      <div class="rule"></div>
+      <div class="grid">
+        <div class="card"><h3>Startups</h3><p>Getting incorporated, registered with the right authorities, and set up with sound books from day one.</p></div>
+        <div class="card"><h3>SMEs</h3><p>Keeping returns filed, staff managed, and the brand growing while the owner runs the business.</p></div>
+        <div class="card"><h3>Corporates</h3><p>Audit support, governance, HR policy, and compliance across a larger operation.</p></div>
+        <div class="card"><h3>Individuals</h3><p>Academic and business research help, from proposal to thesis guidance.</p></div>
+      </div>
+      <div class="row"><a class="cta" href="#services">See the services</a><a class="cta ghost" href="#process">How we work</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- SERVICES HUB -->
+<div class="view" id="v-services" hidden>
+  <div class="banner">
+    <pre class="bin" id="bin" aria-hidden="true"></pre>
+    <div class="wrap">
+      <div class="crumb"><a href="#home">Home</a> / Services</div>
+      <h1 class="title"><span class="a">Our</span><span class="b">Services</span></h1>
+      <div class="rule"></div>
+      <p class="lede">We provide comprehensive business support solutions tailored to startups, SMEs, corporates, and individuals. Our services are designed to ensure regulatory compliance, operational efficiency, and sustainable business growth.</p>
+    </div>
+  </div>
+  <section class="pad">
+    <div class="wrap">
+      <div class="grid" id="hub-services" style="margin-top:0"></div>
+      <p style="text-align:center;text-transform:uppercase;letter-spacing:.03em;font-size:clamp(1rem,2.4vw,1.25rem);max-width:50rem;margin:56px auto 0;padding-top:34px;border-top:1px solid var(--rule)">Through these integrated services, we empower businesses and institutions to achieve compliance, efficiency, growth, and sustainability.</p>
+    </div>
+  </section>
+</div>
+
+<!-- SERVICE DETAIL -->
+<div class="view" id="v-service" hidden>
+  <div class="banner">
+    <div class="wrap">
+      <div class="crumb"><a href="#home">Home</a> / <a href="#services">Services</a> / <span id="s-crumb"></span></div>
+      <h1 class="title" id="s-title"></h1>
+      <div class="rule"></div>
+      <p class="lede" id="s-lede"></p>
+    </div>
+  </div>
+  <section class="pad">
+    <div class="wrap two" style="grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)">
+      <div>
+        <h2 style="font-size:.85rem;text-transform:uppercase;letter-spacing:.14em;color:var(--slate)">What this covers</h2>
+        <ul class="items" id="s-items"></ul>
+      </div>
+      <aside class="side">
+        <h3>Good fit for</h3>
+        <ul><li>Startups</li><li>SMEs</li><li>Corporates</li><li>Individuals</li></ul>
+        <div class="row" style="margin-top:22px"><a class="cta" id="s-ask" href="#contact">Ask about this</a></div>
+        <p class="muted" style="font-size:.9rem;margin-top:14px">Tell us what you need and we will come back to you.</p>
+      </aside>
+    </div>
+    <div class="wrap"><div class="pager" id="s-pager"></div></div>
+  </section>
+</div>
+
+<!-- PROCESS -->
+<div class="view" id="v-process" hidden>
+  <div class="banner">
+    <div class="wrap">
+      <div class="crumb"><a href="#home">Home</a> / How we work</div>
+      <h1 class="title"><span class="a">How we</span><span class="b">Work</span></h1>
+      <div class="rule"></div>
+      <p class="lede">A simple path from first conversation to finished work, built around the client.</p>
+    </div>
+  </div>
+  <section class="pad">
+    <div class="wrap">
+      <ol class="steps" style="list-style:none;padding:0;margin-top:0">
+        <li><div><h3>Listen</h3><p>We start with your situation: what you run, what is outstanding, and what you want to achieve. Customer-centricity is a core value, and it starts here.</p></div></li>
+        <li><div><h3>Assess</h3><p>We work out which requirements apply to you and where the gaps are, whether that is a missing registration, untidy books, or an HR policy that does not exist yet.</p></div></li>
+        <li><div><h3>Deliver</h3><p>Our team carries out the work, from filings and financial reports to contracts, campaigns, and research, and keeps you informed along the way.</p></div></li>
+        <li><div><h3>Support</h3><p>Compliance is ongoing, with monthly and annual deadlines. We stay alongside you so nothing slips and the next step is always clear.</p></div></li>
+      </ol>
+      <div class="row"><a class="cta" href="#contact">Start an enquiry</a><a class="cta ghost" href="#faq">Read the FAQ</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- COMPLIANCE GUIDE -->
+<div class="view" id="v-compliance-guide" hidden>
+  <div class="banner">
+    <div class="wrap">
+      <div class="crumb"><a href="#home">Home</a> / Compliance guide</div>
+      <h1 class="title"><span class="a">Compliance</span><span class="b">Guide</span></h1>
+      <div class="rule"></div>
+      <p class="lede">The six Zambian bodies our registration and compliance team deals with, in plain language.</p>
+    </div>
+  </div>
+  <section class="pad">
+    <div class="wrap">
+      <div>
+        <div class="body-card"><div class="code">PACRA</div><div><h3>Patents and Companies Registration Agency</h3><p>Registers companies and business names. You meet it when you incorporate and when you update company details.</p><p class="how"><a href="#registration">How we help: business incorporation →</a></p></div></div>
+        <div class="body-card"><div class="code">ZRA</div><div><h3>Zambia Revenue Authority</h3><p>Collects tax. You meet it for your TPIN, VAT registration, and regular returns, and when you need a tax clearance certificate.</p><p class="how"><a href="#registration">How we help: TPIN, VAT, returns, clearance →</a></p></div></div>
+        <div class="body-card"><div class="code">NAPSA</div><div><h3>National Pension Scheme Authority</h3><p>Runs the national pension scheme. Employers register and make contributions for their staff.</p><p class="how"><a href="#registration">How we help: social security compliance →</a></p></div></div>
+        <div class="body-card"><div class="code">NHIMA</div><div><h3>National Health Insurance Management Authority</h3><p>Manages national health insurance. Employers register and contribute for their employees.</p><p class="how"><a href="#registration">How we help: registration and filings →</a></p></div></div>
+        <div class="body-card"><div class="code">NCC</div><div><h3>National Council for Construction</h3><p>Regulates the construction industry. Contractors register here to take on construction work.</p><p class="how"><a href="#registration">How we help: NCC processes →</a></p></div></div>
+        <div class="body-card"><div class="code">ZPPA</div><div><h3>Zambia Public Procurement Authority</h3><p>Oversees public procurement. You meet it when you want to bid for government tenders.</p><p class="how"><a href="#registration">How we help: tender participation →</a></p></div></div>
+      </div>
+      <p class="muted" style="margin-top:28px;max-width:40rem">This guide is a general introduction. Requirements depend on your business, so speak to our team about your situation.</p>
+      <div class="row"><a class="cta" href="#registration">See registration &amp; compliance</a><a class="cta ghost" href="#contact">Ask a question</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- FAQ -->
+<div class="view" id="v-faq" hidden>
+  <div class="banner">
+    <div class="wrap">
+      <div class="crumb"><a href="#home">Home</a> / FAQ</div>
+      <h1 class="title"><span class="a">Common</span><span class="b">Questions</span></h1>
+      <div class="rule"></div>
+    </div>
+  </div>
+  <section class="pad">
+    <div class="wrap">
+      <details><summary>Who do you work with?</summary><p>Startups, SMEs, corporates, and individuals. Our services are tailored to each, from first-time company registration to audit support for larger organisations.</p></details>
+      <details><summary>Where are you based?</summary><p>We are based in Lusaka and aim to be a leading consultancy and service provider in Zambia and beyond.</p></details>
+      <details><summary>Can you register my company and set up my tax?</summary><p>Yes. We support business incorporation with PACRA, TPIN and VAT registration with ZRA, and the related NAPSA and NHIMA processes. See <a href="#registration"><u>Corporate Registration &amp; Regulatory Compliance</u></a>.</p></details>
+      <details><summary>Do you keep books and run payroll?</summary><p>Yes. Our accounting team provides bookkeeping, payroll management, financial reporting, budgeting, and tax advisory. See <a href="#accounting"><u>Accounting &amp; Auditing</u></a>.</p></details>
+      <details><summary>Can you help with HR policies and employment contracts?</summary><p>Yes. We deliver end-to-end HR solutions including contracts, policy development, performance management, and labour law compliance advisory.</p></details>
+      <details><summary>I am a student. Do you help with research?</summary><p>We offer proposal writing, data collection, analysis, and thesis guidance for academic work, and feasibility studies for business decisions. See <a href="#research"><u>Academic Research &amp; Consultancy</u></a>.</p></details>
+      <details><summary>How much does it cost?</summary><p>It depends on what you need. Tell us about your situation through the <a href="#contact"><u>enquiry page</u></a> and we will respond.</p></details>
+      <div class="row"><a class="cta" href="#contact">Ask us something else</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- CONTACT -->
+<div class="view" id="v-contact" hidden>
+  <div class="banner" style="padding-bottom:64px">
+    <svg viewBox="0 0 120 120" aria-hidden="true" style="position:absolute;right:8%;top:50%;transform:translateY(-50%);width:min(22vw,220px)"><path d="M10 100 L40 62 L58 74 L92 26" fill="none" stroke="var(--amber)" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M72 22 L98 18 L96 46 Z" fill="var(--amber)"/></svg>
+    <div class="wrap">
+      <div class="crumb"><a href="#home">Home</a> / Contact</div>
+      <h1 class="title"><span class="a">Get</span><span class="b">In Touch</span></h1>
+      <div class="rule"></div>
+      <p class="lede">We'd love to hear from you! For inquiries, consultations, or more information about our services, please reach out to us today. Our team is ready to assist you.</p>
+    </div>
+  </div>
+  <section class="pad">
+    <div class="wrap two">
+      <form class="form" id="enq" onsubmit="return false">
+        <div><label for="f-name">Your name</label><input type="text" id="f-name" autocomplete="name" placeholder="e.g. Mutale Banda"></div>
+        <div><label for="f-who">I am a</label>
+          <select id="f-who"><option>Startup</option><option>SME</option><option>Corporate</option><option>Individual</option></select></div>
+        <fieldset><legend>I am interested in</legend>
+          <div class="checks" id="f-svc"></div></fieldset>
+        <div><label for="f-msg">Tell us what you need</label><textarea id="f-msg" placeholder="A few lines about your business and what you want help with."></textarea></div>
+        <div><label for="f-reach">How should we reach you</label><input type="text" id="f-reach" placeholder="Phone number or email"></div>
+      </form>
+      <div>
+        <h2 style="font-size:.85rem;text-transform:uppercase;letter-spacing:.14em;color:var(--slate);margin-bottom:12px">Your enquiry</h2>
+        <div class="preview" id="preview" aria-live="polite"></div>
+        <div class="row" style="margin-top:16px"><button class="cta" id="copy" type="button">Copy enquiry</button><span id="copied" class="muted" style="align-self:center" role="status"></span></div>
+        <div id="channels"></div>
+        <p class="muted" style="margin-top:14px;font-size:.92rem">Copy this and send it to us. It gives our team what they need to respond properly.</p>
+        <dl class="ctable">
+          <div><dt>Location</dt><dd>Lusaka, Zambia</dd></div>
+          <div id="c-phone-row"><dt>Phone</dt><dd id="c-phone"></dd></div>
+          <div id="c-email-row"><dt>Email</dt><dd id="c-email"></dd></div>
+        </dl>
+        <div class="loc"><span class="pin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="#ffffff"/></svg></span><span>Lusaka</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ASK -->
+<div class="view" id="v-ask" hidden>
+  <div class="banner">
+    <div class="wrap">
+      <div class="crumb"><a href="#home">Home</a> / Ask Kusanga</div>
+      <h1 class="title"><span class="a">Ask</span><span class="b">Kusanga</span></h1>
+      <div class="rule"></div>
+      <p class="lede">Answer a few quick questions, or type your own. You get an instant answer about our services and the Zambian law behind them.</p>
+    </div>
+  </div>
+  <section class="pad">
+    <div class="wrap two" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start">
+      <div>
+        <div class="chat">
+          <div class="chat-head"><span>Kusanga assistant</span><button type="button" id="a-reset">Start over</button></div>
+          <div class="chat-log" id="a-log" role="log" aria-live="polite"></div>
+          <div class="quick" id="a-quick"></div>
+          <form class="askrow" id="a-form" onsubmit="return false">
+            <input type="text" id="a-input" placeholder="Type your question, e.g. Do I need to register for VAT?" aria-label="Your question" autocomplete="off">
+            <button type="submit">Ask</button>
+          </form>
+        </div>
+        <p class="disc">These answers are general information about our services and the Zambian laws behind them. They are not legal advice. Laws, rates, and thresholds change, so our team confirms the current position for your case.</p>
+      </div>
+      <aside class="side zone">
+        <h3>Request zone</h3>
+        <p>Prefer to talk to a person? Send your request straight to our team on WhatsApp or by email.</p>
+        <div class="field"><label for="z-name">Your name</label><input type="text" id="z-name" autocomplete="name"></div>
+        <div class="field"><label for="z-msg">Your request</label><textarea id="z-msg" placeholder="What do you need help with?"></textarea></div>
+        <div id="z-chan"></div>
+        <p class="note">Your chat question is added here automatically when you choose Send my question to the team.</p>
+      </aside>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b style="letter-spacing:.06em">KUSANGA CONSULTANCY AND GENERAL SERVICES</b>
+      <p style="margin-top:10px;opacity:.85;max-width:26rem">Compliance, accounting, HR, marketing, and research support for startups, SMEs, corporates, and individuals. Lusaka, Zambia.</p>
+      <p style="margin-top:10px">kusangaconsultancy@gmail.com<br>+260 972 300 165 (WhatsApp)</p>
+    </div>
+    <div><h4>Explore</h4><a href="#about">About</a><a href="#process">How we work</a><a href="#compliance-guide">Compliance guide</a><a href="#ask">Ask Kusanga</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+    <div><h4>Services</h4><div id="foot-services"></div></div>
+    <div class="copy">© Kusanga Consultancy and General Services</div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  /* Fill these in to show them on the Contact page. */
+  var CONTACT = { whatsapp: "260972300165", phone: "+260 972 300 165", phones: ["+260 972 300 165 (WhatsApp)", "+260 963 514 427", "+260 972 528 059"], email: "kusangaconsultancy@gmail.com" }; /* whatsapp: digits only with country code, e.g. 260971234567 */
+
+  var SERVICES = [
+    { id: "registration", name: "Corporate Registration & Regulatory Compliance", short: "Registration & Compliance", icon: "M6 4h9l4 4v12H6zM14 4v5h5M9 13h7M9 17h5",
+      lede: "We assist clients in meeting all statutory requirements with services covering company registration, tax and social security compliance, and tender participation.",
+      items: [["Business incorporation","Registering your company with PACRA."],["TPIN and VAT registration","Getting set up with ZRA."],["Monthly and annual return filings","Keeping your filings on time."],["Social security compliance","NAPSA and NHIMA processes for you and your staff."],["Tender participation","Support with ZPPA processes and NCC requirements."],["Compliance and clearance certificates","Obtaining the certificates you need."]] },
+    { id: "accounting", name: "Accounting & Auditing Services", short: "Accounting & Auditing", icon: "M5 20V10M12 20V4M19 20v-7M3 20h18",
+      lede: "Our accounting team provides bookkeeping, payroll management, financial reporting, budgeting, and tax advisory services to ensure accurate financial management.",
+      items: [["Bookkeeping","Accurate day-to-day records."],["Payroll management","Staff paid correctly and on time."],["Financial reporting","Clear reports you can act on."],["Budgeting","Plans that tie to your goals."],["Tax advisory","Guidance on your tax position."],["Audit support","Internal and external audit support, compliance audits, and financial risk assessments to strengthen financial governance."]] },
+    { id: "hr", name: "Human Resource Services", short: "Human Resources", icon: "M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 11a2.5 2.5 0 1 0 0-5M17 14c2.5.3 4 2.5 4 6",
+      lede: "We deliver end-to-end HR solutions. Our approach ensures effective workforce management and organizational productivity.",
+      items: [["Employment contracts","Clear terms for you and your staff."],["HR policy development","Written policies that fit your organisation."],["Performance management","Ways to set goals and review progress."],["Labour law compliance advisory","Advice on meeting your obligations as an employer."]] },
+    { id: "marketing", name: "Marketing & Business Development", short: "Marketing & Growth", icon: "M4 14v-4l11-5v14zM15 9c3 0 5 1.3 5 3s-2 3-5 3M7 16l1 4h3",
+      lede: "We help businesses grow. Our goal is to enhance brand visibility and customer engagement while driving revenue growth.",
+      items: [["Strategic marketing plans","A plan with a clear direction."],["Branding","An identity people recognise."],["Digital campaigns","Reaching customers online."],["Market research","Knowing your customers and competitors."],["Sales optimization","Turning attention into revenue."]] },
+    { id: "research", name: "Academic Research & Consultancy", short: "Research & Consultancy", icon: "M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM15 15l5 5M8 10h4M10 8v4",
+      lede: "We provide expert research support for both academic and business purposes.",
+      items: [["Proposal writing","Shaping a strong research proposal."],["Data collection","Gathering the data your study needs."],["Analysis","Making sense of the results."],["Thesis guidance","Support as you write up."],["Feasibility studies","Evidence for informed decision-making."]] }
+  ];
+
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+  function icon(d) { return '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="' + d + '"/></svg>'; }
+
+  function cards(target) {
+    SERVICES.forEach(function (s) {
+      var a = el("a", "card", icon(s.icon) + "<h3>" + esc(s.name) + "</h3><p>" + esc(s.lede) + '</p><span class="more">Explore →</span>');
+      a.href = "#" + s.id; target.appendChild(a);
+    });
+  }
+  cards(document.getElementById("home-services"));
+  cards(document.getElementById("hub-services"));
+  var fs = document.getElementById("foot-services");
+  SERVICES.forEach(function (s) { var a = el("a", null, esc(s.short)); a.href = "#" + s.id; fs.appendChild(a); });
+
+  /* binary texture */
+  var seed = 7, out = "";
+  for (var i = 0; i < 900; i++) { seed = (seed * 1103515245 + 12345) & 0x7fffffff; out += (seed >> 16) & 1 ? "1" : "0"; if (i % 5 === 4) out += " "; }
+  document.getElementById("bin").textContent = out;
+
+  /* contact composer */
+  var checks = document.getElementById("f-svc");
+  SERVICES.forEach(function (s) {
+    var l = el("label", null, '<input type="checkbox" value="' + esc(s.short) + '" data-id="' + s.id + '"> ' + esc(s.short));
+    checks.appendChild(l);
+  });
+  function build() {
+    var n = document.getElementById("f-name").value.trim();
+    var w = document.getElementById("f-who").value;
+    var sv = [].slice.call(checks.querySelectorAll("input:checked")).map(function (c) { return c.value; });
+    var m = document.getElementById("f-msg").value.trim();
+    var r = document.getElementById("f-reach").value.trim();
+    var t = "Hello Kusanga Consultancy and General Services,\n\n" +
+      "My name is " + (n || "[your name]") + " and I am a " + w.toLowerCase() + ".\n" +
+      "I am interested in: " + (sv.length ? sv.join(", ") : "[choose a service]") + ".\n\n" +
+      (m || "[Tell us what you need]") + "\n\n" +
+      "Reach me on: " + (r || "[phone or email]");
+    document.getElementById("preview").textContent = t;
+    return t;
+  }
+  document.getElementById("enq").addEventListener("input", build);
+  document.getElementById("copy").addEventListener("click", function () {
+    var t = build(), note = document.getElementById("copied");
+    function ok() { note.textContent = "Copied"; setTimeout(function () { note.textContent = ""; }, 2000); }
+    function fallback() {
+      var r = document.createRange(); r.selectNodeContents(document.getElementById("preview"));
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); note.textContent = "Selected, press copy";
+    }
+    try { navigator.clipboard.writeText(t).then(ok, fallback); } catch (e) { fallback(); }
+  });
+  var cp = document.getElementById("c-phone"), ce = document.getElementById("c-email");
+  if (CONTACT.phone) cp.innerHTML = (CONTACT.phones || [CONTACT.phone]).map(esc).join("<br>"); else document.getElementById("c-phone-row").hidden = true;
+  if (CONTACT.email) ce.textContent = CONTACT.email; else document.getElementById("c-email-row").hidden = true;
+  build();
+
+  /* request channels: WhatsApp, email, copy */
+  function chan(target, text, subject) {
+    target.innerHTML = "";
+    var box = el("div", "ho");
+    var wa = String(CONTACT.whatsapp || "").replace(/\D/g, "");
+    if (wa) {
+      var a = el("a", "cta sm wa", "Send on WhatsApp");
+      a.href = "https://wa.me/" + wa + "?text=" + encodeURIComponent(text);
+      a.target = "_blank"; a.rel = "noopener"; box.appendChild(a);
+    }
+    if (CONTACT.email) {
+      var m = el("a", "cta sm", "Send by email");
+      m.href = "mailto:" + CONTACT.email + "?subject=" + encodeURIComponent(subject || "Enquiry from website") + "&body=" + encodeURIComponent(text);
+      box.appendChild(m);
+    }
+    var c = el("button", "cta sm ghost", "Copy request"); c.type = "button";
+    var done = el("span", "addr", ""); done.setAttribute("role", "status");
+    c.addEventListener("click", function () {
+      function ok() { done.textContent = "Copied. Paste it into WhatsApp or an email to us."; }
+      function no() { done.textContent = "Select the text and copy it manually."; }
+      try { navigator.clipboard.writeText(text).then(ok, no); } catch (e) { no(); }
+    });
+    box.appendChild(c);
+    var bits = [];
+    if (CONTACT.whatsapp) bits.push("WhatsApp " + (CONTACT.phone || "+" + wa));
+    if (CONTACT.email) bits.push(CONTACT.email);
+    if (bits.length) box.appendChild(el("span", "addr", esc(bits.join(" · "))));
+    else box.appendChild(el("span", "addr", "WhatsApp and email buttons appear here once our contact details are added."));
+    box.appendChild(done);
+    target.appendChild(box);
+  }
+  function enquiryText(name, who, msg) {
+    return "Hello Kusanga Consultancy and General Services,\n\nMy name is " + (name || "[your name]") + (who ? " and I am a " + who.toLowerCase() : "") + ".\n\n" + (msg || "[Tell us what you need]") + "\n\nPlease get back to me.";
+  }
+  var chEl = document.getElementById("channels");
+  function contactChan() {
+    var sv = [].slice.call(checks.querySelectorAll("input:checked")).map(function (c) { return c.value; });
+    chan(chEl, build(), "Enquiry: " + (sv.join(", ") || "Kusanga services"));
+  }
+  document.getElementById("enq").addEventListener("input", contactChan);
+  contactChan();
+
+  /* request zone on the Ask page */
+  var zName = document.getElementById("z-name"), zMsg = document.getElementById("z-msg"), zChan = document.getElementById("z-chan");
+  function zone() { chan(zChan, enquiryText(zName.value.trim(), st.who, zMsg.value.trim()), "Enquiry from website"); }
+  zName.addEventListener("input", zone); zMsg.addEventListener("input", zone);
+
+  /* knowledge base: general answers tied to the Zambian statutes */
+  var L = {
+    co: "Companies Act, 2017 (Act No. 10 of 2017)",
+    ta: "Tax Administration Act, 2014 (Act No. 1 of 2014)",
+    vat: "Value Added Tax Act, 2014 (Act No. 4 of 2014)",
+    it: "Income Tax Act (Cap. 323) and the annual Finance Acts",
+    np: "National Pension Scheme Act, 2015 (Act No. 40 of 2015)",
+    nh: "National Health Insurance Act, 2018 (Act No. 2 of 2018)",
+    pp: "Public Procurement Act, 2020 (Act No. 8 of 2020)",
+    nc: "National Council for Construction Act, 2020 (Act No. 10 of 2020)",
+    ec: "Employment Code Act, 2019 (Act No. 3 of 2019)",
+    dp: "Data Protection Act, 2021 (Act No. 3 of 2021)",
+    cc: "Competition and Consumer Protection Act, 2010 (Act No. 24 of 2010)"
+  };
+  var KB = [
+    { t: "registration", q: "How do I register a company in Zambia?", kw: "register registration incorporate incorporation company business pacra start name", law: L.co,
+      a: "<p>Companies are incorporated with PACRA. In general you choose and reserve a name, prepare the incorporation details (directors, shareholders, registered office), file with PACRA, and receive your certificate of incorporation.</p><p>After incorporation you will usually register for tax with ZRA and, if you will employ people, with NAPSA and NHIMA.</p>" },
+    { t: "registration", q: "What are annual returns and must I file them?", kw: "annual return returns pacra file filing deregister penalty struck", law: L.co,
+      a: "<p>Companies must file annual returns with PACRA every year. Filing late can bring penalties, and a company that keeps failing to file risks being removed from the register.</p><p>We track your due date and prepare the filing so it goes in on time.</p>" },
+    { t: "registration", q: "What is a TPIN and how do I get one?", kw: "tpin taxpayer identification number zra tax register", law: L.ta,
+      a: "<p>A TPIN is the Taxpayer Identification Number issued by ZRA. You need it to deal with ZRA, file returns, and pay tax. Businesses and individuals each have their own.</p><p>We handle the registration and make sure your details are set up correctly.</p>" },
+    { t: "registration", q: "Do I need to register for VAT?", kw: "vat value added tax threshold turnover register zra", law: L.vat,
+      a: "<p>VAT registration becomes compulsory once your taxable turnover passes the threshold set in law. The threshold has been changed through national budgets, so we confirm the current figure for you instead of quoting an old one.</p><p>Once registered, you charge VAT on taxable supplies and file VAT returns regularly.</p>" },
+    { t: "registration", q: "What is turnover tax?", kw: "turnover tax small business income presumptive", law: L.it,
+      a: "<p>Turnover tax is a simplified tax for small businesses, charged on turnover instead of on profit. Whether you qualify depends on your turnover and the type of business, and the rules are updated in the national budget.</p><p>We check which regime suits you.</p>" },
+    { t: "registration", q: "What do I need to do for NAPSA and NHIMA?", kw: "napsa nhima pension health insurance employer contribution employees social security", law: L.np + "; " + L.nh,
+      a: "<p>Employers register with NAPSA (pension) and NHIMA (health insurance) and pay monthly contributions for their employees. Rates and earnings limits are set by the authorities and reviewed from time to time.</p><p>We register you, work out the amounts, and prepare the monthly filings.</p>" },
+    { t: "registration", q: "How do I bid for government tenders?", kw: "tender tenders bid government procurement zppa supplier public", law: L.pp,
+      a: "<p>Public procurement is regulated by ZPPA. Procuring entities typically ask bidders for proof that the business is properly registered and compliant, such as PACRA registration and a valid tax clearance certificate, and for contractors, NCC registration where it applies.</p><p>We prepare your compliance documents and support your tender participation.</p>" },
+    { t: "registration", q: "What is a tax clearance certificate?", kw: "tax clearance certificate compliance zra", law: L.ta,
+      a: "<p>A tax clearance certificate is issued by ZRA to show that your tax affairs are up to date. It is commonly asked for with tenders, licence applications, and some contracts. Your returns must be filed and what is due settled before it can be issued.</p>" },
+    { t: "registration", q: "Do I need to register with NCC?", kw: "ncc construction contractor council building register", law: L.nc,
+      a: "<p>Contractors who carry out construction work generally must be registered with the National Council for Construction. The category you register in depends on the type and size of the work.</p><p>We guide you through the NCC process.</p>" },
+    { t: "accounting", q: "Do I have to keep accounting records?", kw: "records bookkeeping books accounts keep", law: L.co,
+      a: "<p>Yes. Companies must keep proper accounting records that show their transactions and financial position. Good books also make tax returns, loan applications, and audits much easier.</p><p>Our team handles bookkeeping for you.</p>" },
+    { t: "accounting", q: "What does payroll involve?", kw: "payroll paye salary salaries deductions employees pay", law: L.it + "; " + L.np + "; " + L.nh,
+      a: "<p>Running payroll means working out each employee's pay, deducting PAYE and the employee share of statutory contributions, paying staff, and remitting PAYE and contributions to ZRA, NAPSA, and NHIMA by their deadlines.</p><p>We manage the whole cycle.</p>" },
+    { t: "accounting", q: "Does my business need an audit?", kw: "audit auditing audited financial statements external internal", law: L.co + " and sector regulations",
+      a: "<p>It depends on the type and size of the entity and on any lender, regulator, or donor requirements. Some entities must have their financial statements audited, others do it by choice.</p><p>We tell you what applies to you and support internal and external audits, compliance audits, and financial risk assessments.</p>" },
+    { t: "accounting", q: "Can you file my tax returns?", kw: "tax returns file filing monthly annual deadline zra advisory", law: L.ta,
+      a: "<p>Yes. Returns are filed on a monthly or annual cycle depending on the tax, and each has a due date. Late filing and late payment can attract penalties and interest.</p><p>We prepare and file your returns on time and advise on your tax position.</p>" },
+    { t: "hr", q: "Do I need a written employment contract?", kw: "contract employment written employee hire hiring agreement", law: L.ec,
+      a: "<p>The Employment Code sets out the types of contract and requires employment terms to be clear. A written contract protects both employer and employee.</p><p>We draft contracts that fit the role and the law.</p>" },
+    { t: "hr", q: "Can I put a new employee on probation?", kw: "probation probationary period new employee", law: L.ec,
+      a: "<p>The Employment Code allows probation but sets rules on how it is used and how long it can last. Because those details matter if there is a dispute, we confirm the current provisions against your contract before you rely on them.</p>" },
+    { t: "hr", q: "How do I dismiss an employee properly?", kw: "dismiss dismissal terminate termination fire redundancy notice disciplinary", law: L.ec,
+      a: "<p>Take advice before acting. The Employment Code requires a fair process and valid reasons, and notice or payment in lieu where it applies. Skipping steps is a common reason employers lose cases.</p><p>We guide you through the process step by step.</p>" },
+    { t: "hr", q: "Do we need HR policies?", kw: "policy policies handbook hr staff manual", law: L.ec,
+      a: "<p>Yes. Written policies on conduct, leave, discipline, and grievances make expectations clear and help you show that you followed a fair process. They must also meet the minimum standards in the Employment Code.</p>" },
+    { t: "marketing", q: "Can you build a marketing plan for my business?", kw: "marketing plan strategy brand branding growth sales customers", law: L.cc + " applies to advertising claims",
+      a: "<p>Yes. We start with who your customers are and what you want to achieve, then build a plan covering branding, channels, campaigns, and sales targets, with a way to measure results.</p>" },
+    { t: "marketing", q: "Are there rules for advertising?", kw: "advertising advertise claims rules consumer law misleading", law: L.cc,
+      a: "<p>Yes. Advertising claims must be truthful and must not mislead customers. Sector regulators may add rules for areas such as financial services, health, or alcohol.</p>" },
+    { t: "marketing", q: "Can I use customer phone numbers and emails for marketing?", kw: "data customer personal phone email list sms privacy marketing consent", law: L.dp,
+      a: "<p>Personal data must be handled lawfully. In general you should collect only what you need, tell people how you will use it, keep it secure, and respect requests to stop. We build this into your campaigns.</p>" },
+    { t: "research", q: "Do you help with theses and proposals?", kw: "thesis proposal dissertation academic student research writing university", law: "Your institution's research and academic integrity rules apply",
+      a: "<p>Yes. We help with proposal writing, research design, data collection, analysis, and thesis guidance. The work stays yours, and we guide you so you understand every step.</p>" },
+    { t: "research", q: "What is a feasibility study?", kw: "feasibility study viability investment decision business plan", law: "",
+      a: "<p>A feasibility study tests whether a project or business idea is likely to work before you commit money to it. It covers the market, costs, operations, and risks, and ends with a clear recommendation.</p>" },
+    { t: "research", q: "What should I consider when collecting data from people?", kw: "survey data collection respondents ethics consent personal", law: L.dp,
+      a: "<p>Participants should know what the study is for and agree to take part, and personal information must be protected. Many institutions also require ethical clearance.</p>" },
+    { t: "general", q: "How much do your services cost?", kw: "cost price pricing fee fees charge quote how much", law: "",
+      a: "<p>It depends on the service and the size of the job, so we quote after hearing what you need. Send us a short description and we will respond.</p>" },
+    { t: "general", q: "What documents should I prepare?", kw: "documents prepare bring need requirements", law: "",
+      a: "<p>It depends on the service. For registration, expect to need identification for directors and shareholders and your proposed business name. For accounting, your bank statements and sales and expense records. Tell us what you need and we will send the exact list.</p>" },
+    { t: "general", q: "Where are you based?", kw: "where location based office lusaka", law: "",
+      a: "<p>We are based in Lusaka, Zambia.</p>" }
+  ];
+  var WHO = ["Startup", "SME", "Corporate", "Individual"];
+  var TOPICS = SERVICES.map(function (s) { return [s.id, s.short]; }).concat([["general", "Something else"]]);
+  var st = { who: "", last: "" };
+  var aLog = document.getElementById("a-log"), aQuick = document.getElementById("a-quick"), aIn = document.getElementById("a-input");
+
+  function say(cls, html) { var d = el("div", "msg " + cls, html); aLog.appendChild(d); aLog.scrollTop = aLog.scrollHeight; return d; }
+  function quick(items) {
+    aQuick.innerHTML = "";
+    items.forEach(function (it) { var b = el("button", "q", esc(it[0])); b.type = "button"; b.addEventListener("click", it[1]); aQuick.appendChild(b); });
+  }
+  function svcOf(id) { var r = null; SERVICES.forEach(function (s) { if (s.id === id) r = s; }); return r; }
+  function toTeam() {
+    var q = st.last || "[your question]";
+    var text = enquiryText(zName.value.trim(), st.who, "My question: " + q);
+    var m = say("bot", "<p>Send your question to our team and a person will respond.</p>");
+    var slot = el("div"); m.appendChild(slot); chan(slot, text, "Question for Kusanga");
+    if (!zMsg.value.trim()) { zMsg.value = "My question: " + q; }
+    zone();
+    quick([["Ask another question", topics], ["Start over", start]]);
+  }
+  function answer(e) {
+    st.last = e.q;
+    say("me", esc(e.q));
+    var s = svcOf(e.t);
+    var html = e.a + (e.law ? '<div class="law"><b>Legal basis:</b> ' + esc(e.law) + "</div>" : "");
+    if (s) html += '<div class="nxt">Our service: <a href="#' + s.id + '">' + esc(s.short) + " →</a></div>";
+    say("bot", html);
+    var rel = KB.filter(function (k) { return k.t === e.t && k !== e; }).slice(0, 3).map(function (k) { return [k.q, function () { answer(k); }]; });
+    quick(rel.concat([["Choose another topic", topics], ["Send my question to the team", toTeam]]));
+  }
+  function listTopic(id) {
+    var name = TOPICS.filter(function (t) { return t[0] === id; })[0][1];
+    say("me", esc(name));
+    say("bot", "<p>Here are common questions about this. Pick one or type your own below.</p>");
+    var items = KB.filter(function (k) { return k.t === id; }).map(function (k) { return [k.q, function () { answer(k); }]; });
+    quick(items.concat([["Back to topics", topics]]));
+  }
+  function topics() {
+    say("bot", "<p>What do you need help with?</p>");
+    quick(TOPICS.map(function (t) { return [t[1], function () { listTopic(t[0]); }]; }));
+  }
+  function start() {
+    aLog.innerHTML = ""; st.who = ""; st.last = "";
+    say("bot", "<p>Hello, welcome to Kusanga Consultancy and General Services.</p><p>I answer questions about our services and the Zambian laws behind them. Who are you asking as?</p>");
+    quick(WHO.map(function (w) { return [w, function () { st.who = w; say("me", esc(w)); zone(); topics(); }]; }));
+  }
+  var STOP = "the a an and or of to for in on is are do does i my me we you your can how what it be with at by from this that about need get".split(" ");
+  function words(s) { return s.toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(function (w) { return w && STOP.indexOf(w) < 0; }); }
+  function match(text) {
+    var qw = words(text), best = [], top = 0;
+    KB.forEach(function (k) {
+      var kw = (k.kw + " " + k.q).toLowerCase(), sc = 0;
+      qw.forEach(function (w) { if (kw.split(/[^a-z0-9]+/).indexOf(w) > -1) sc += 2; else if (w.length > 3 && kw.indexOf(w) > -1) sc += 1; });
+      if (sc > top) { top = sc; best = [k]; } else if (sc === top && sc > 0) { best.push(k); }
+    });
+    return top >= 2 ? best : [];
+  }
+  document.getElementById("a-form").addEventListener("submit", function () {
+    var t = aIn.value.trim(); if (!t) return;
+    aIn.value = "";
+    var r = match(t);
+    if (r.length) { answer(r[0]); aLog.lastChild.previousSibling && 0; return; }
+    st.last = t; say("me", esc(t));
+    say("bot", "<p>I could not match that to a ready answer, and I would rather not guess on a legal question. Our team can answer it directly.</p>");
+    quick([["Send my question to the team", toTeam], ["Choose a topic", topics]]);
+  });
+  document.getElementById("a-reset").addEventListener("click", start);
+  start(); zone();
+
+  /* slideshow */
+  (function () {
+    var show = document.getElementById("show"), sl = [].slice.call(show.querySelectorAll(".slide")), dots = document.getElementById("dots");
+    var idx = 0, timer = null, paused = false, hover = false, pb = document.getElementById("sh-pause");
+    var rm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (rm) { paused = true; pb.textContent = "Play"; pb.setAttribute("aria-label", "Play slideshow"); }
+    sl.forEach(function (s, n) { var b = el("button", "dot", ""); b.type = "button"; b.setAttribute("aria-label", "Show slide " + (n + 1)); b.addEventListener("click", function () { go(n, true); }); dots.appendChild(b); });
+    function go(n, user) {
+      idx = (n + sl.length) % sl.length;
+      sl.forEach(function (s, k) {
+        var on = k === idx; s.classList.toggle("on", on); s.setAttribute("aria-hidden", on ? "false" : "true");
+        [].forEach.call(s.querySelectorAll("a"), function (a) { a.tabIndex = on ? 0 : -1; });
+      });
+      [].forEach.call(dots.children, function (d, k) { if (k === idx) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current"); });
+      if (user) restart();
+    }
+    function tick() { if (paused || hover || document.hidden || document.getElementById("v-home").hidden) return; go(idx + 1); }
+    function restart() { clearInterval(timer); if (!paused) timer = setInterval(tick, 6500); }
+    document.getElementById("sh-prev").addEventListener("click", function () { go(idx - 1, true); });
+    document.getElementById("sh-next").addEventListener("click", function () { go(idx + 1, true); });
+    pb.addEventListener("click", function () {
+      paused = !paused; pb.textContent = paused ? "Play" : "Pause"; pb.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow"); restart();
+    });
+    show.addEventListener("mouseenter", function () { hover = true; });
+    show.addEventListener("mouseleave", function () { hover = false; });
+    go(0); restart();
+  })();
+
+  /* router */
+  var pages = ["home","about","services","process","compliance-guide","faq","contact","ask"];
+  var burger = document.getElementById("burger"), nav = document.getElementById("nav");
+  burger.addEventListener("click", function () {
+    var o = nav.classList.toggle("open"); burger.setAttribute("aria-expanded", o);
+  });
+  function renderService(s) {
+    var i = SERVICES.indexOf(s), words = s.name.split(" & ");
+    document.getElementById("s-crumb").textContent = s.short;
+    document.getElementById("s-title").innerHTML = words.length > 1
+      ? '<span class="a">' + esc(words[0]) + '</span><span class="b">&amp; ' + esc(words[1]) + "</span>"
+      : '<span class="a">' + esc(s.name.split(" ").slice(0, -1).join(" ")) + '</span><span class="b">' + esc(s.name.split(" ").slice(-1)[0]) + "</span>";
+    document.getElementById("s-lede").textContent = s.lede;
+    var ask = document.getElementById("s-ask"), waNum = String(CONTACT.whatsapp || "").replace(/\D/g, "");
+    if (waNum) {
+      ask.href = "https://wa.me/" + waNum + "?text=" + encodeURIComponent("Hello Kusanga Consultancy and General Services, I would like to request: " + s.name + ". Please get back to me.");
+      ask.target = "_blank"; ask.rel = "noopener"; ask.textContent = "Request on WhatsApp";
+    }
+    var bn = document.querySelector("#v-service .banner"), old = bn.querySelector(".art"); if (old) old.remove();
+    var src = document.getElementById("scene-" + s.id);
+    if (src) { var art = el("div", "art"), cl = src.cloneNode(true); cl.removeAttribute("id"); art.appendChild(cl); bn.appendChild(art); }
+    document.getElementById("s-items").innerHTML = s.items.map(function (x) { return "<li><b>" + esc(x[0]) + "</b><span>" + esc(x[1]) + "</span></li>"; }).join("");
+    var p = SERVICES[(i + SERVICES.length - 1) % SERVICES.length], n = SERVICES[(i + 1) % SERVICES.length];
+    document.getElementById("s-pager").innerHTML = '<a href="#' + p.id + '">← ' + esc(p.short) + '</a><a href="#' + n.id + '">' + esc(n.short) + " →</a>";
+  }
+  function route() {
+    var h = (location.hash || "#home").slice(1), svc = null, view;
+    SERVICES.forEach(function (s) { if (s.id === h) svc = s; });
+    if (svc) { view = "service"; renderService(svc); }
+    else if (pages.indexOf(h) > -1) view = h;
+    else { view = "home"; h = "home"; }
+    [].slice.call(document.querySelectorAll(".view")).forEach(function (v) { v.hidden = v.id !== "v-" + view; });
+    [].slice.call(document.querySelectorAll("[data-nav]")).forEach(function (a) {
+      var on = a.getAttribute("data-nav") === (svc ? "services" : h);
+      if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+    nav.classList.remove("open"); burger.setAttribute("aria-expanded", "false");
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", route);
+  route();
+})();
+</script>
+
+</body>
+</html>

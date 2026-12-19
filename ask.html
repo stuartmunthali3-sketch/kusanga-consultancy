@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask Kusanga | Kusanga Consultancy</title>
+<meta name="description" content="Kusanga Consultancy and General Services is a Lusaka-based consultancy offering company registration and regulatory compliance, accounting and auditing, HR, marketing and business development, and academic research.">
+<meta property="og:title" content="Kusanga Consultancy and General Services">
+<meta property="og:description" content="Business support for startups, SMEs, corporates, and individuals in Zambia: compliance, accounting, HR, marketing, and research.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+<a class="brand" href="index.html" aria-label="Kusanga Consultancy and General Services, home"><img src="logo.svg" alt="" width="44" height="44"><span><b>KUSANGA CONSULTANCY</b><small>and general services</small></span></a>
+<button class="burger" id="burger" aria-expanded="false" aria-controls="nav" type="button">Menu</button>
+<nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="compliance.html">Compliance guide</a><a href="ask.html" aria-current="page">Ask Kusanga</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main>
+<div class="banner"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> / Ask Kusanga</div><h1 class="title"><span class="a">Ask</span><span class="b">Kusanga</span></h1><div class="rule"></div><p class="lede">Answer a few quick questions, or type your own. You get an instant answer about our services and the Zambian law behind them.</p></div></div>
+<section class="pad"><div class="wrap two split-ask">
+<div><div class="chat"><div class="chat-head"><span>Kusanga assistant</span><button type="button" id="a-reset">Start over</button></div>
+<div class="chat-log" id="a-log" role="log" aria-live="polite"></div><div class="quick" id="a-quick"></div>
+<form class="askrow" id="a-form"><input type="text" id="a-input" placeholder="Type your question, e.g. Do I need to register for VAT?" aria-label="Your question" autocomplete="off"><button type="submit">Ask</button></form></div>
+<p class="disc">These answers are general information about our services and the Zambian laws behind them. They are not legal advice. Laws, rates, and thresholds change, so our team confirms the current position for your case.</p></div>
+<aside class="side zone"><h3>Request zone</h3><p>Prefer to talk to a person? Send your request straight to our team on WhatsApp or by email.</p>
+<div class="field"><label for="z-name">Your name</label><input type="text" id="z-name" autocomplete="name"></div>
+<div class="field"><label for="z-msg">Your request</label><textarea id="z-msg" placeholder="What do you need help with?"></textarea></div>
+<div id="z-chan"></div><p class="note" style="margin-top:14px">Your chat question is added here when you choose Send my question to the team.</p></aside>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div><b style="letter-spacing:.06em">KUSANGA CONSULTANCY AND GENERAL SERVICES</b><p style="margin-top:10px;opacity:.85;max-width:26rem">Compliance, accounting, HR, marketing, and research support for startups, SMEs, corporates, and individuals. Lusaka, Zambia.</p><p style="margin-top:10px"><span data-fill="email">kusangaconsultancy@gmail.com</span><br><span data-fill="whatsapp">+260 972 300 165 (WhatsApp)</span></p></div>
+<div><h4>Explore</h4><a href="about.html">About</a><a href="compliance.html">Compliance guide</a><a href="ask.html">Ask Kusanga</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div>
+<div><h4>Services</h4><a href="services.html#registration">Registration &amp; Compliance</a><a href="services.html#accounting">Accounting &amp; Auditing</a><a href="services.html#hr">Human Resources</a><a href="services.html#marketing">Marketing &amp; Growth</a><a href="services.html#research">Research &amp; Consultancy</a></div>
+<div class="copy">&copy; Kusanga Consultancy and General Services</div>
+</div></footer>
+<script src="config.js"></script>
+<script src="script.js"></script>
+<script src="assistant.js"></script>
+</body>
+</html>
